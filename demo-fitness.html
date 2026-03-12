@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo | Fitness & Personal Trainer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet" />
+    
+    <!-- CSS (reusing main styles) -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Specific minor overrides for demo -->
+    <style>
+        .demo-badge-banner {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            text-align: center;
+            padding: 10px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            border-bottom: 1px solid rgba(59, 130, 246, 0.3);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .navbar {
+            top: 40px; /* offset for banner */
+        }
+        .hero {
+            padding-top: calc(var(--nav-height) + 8rem);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--surface-border);
+            color: white;
+            font-family: inherit;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        .social-proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .review-card {
+            padding: 2rem;
+            text-align: left;
+        }
+        .review-stars {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+        }
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-badge-banner">Landa Demo ✨ | Questo è un esempio mock-up per Personal Trainer</div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text" style="font-size: 1.2rem;">Marco Coach<span class="logo-accent">.</span></span>
+            </div>
+            <div class="nav-cta-group">
+                <a href="#contact" class="btn btn-outline nav-cta">Inizia Ora</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-glow" style="background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 60%);"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">🔥 Programma 12 Settimane</div>
+                <h1 class="hero-title">Ottieni il Fisico dei tuoi Sogni. <span class="text-gradient" style="background: linear-gradient(135deg, #ef4444, #f97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Senza Diete Estreme.</span></h1>
+                <p class="hero-subtitle">Aiuto professionisti impegnati a perdere fino a 10kg in 90 giorni con un sistema di allenamento sostenibile e scientifico. Solo 5 posti disponibili questo mese.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg shine-effect" style="background: #ef4444;">Prenota la tua Analisi Gratuita</a>
+                </div>
+                <div class="hero-trust">
+                    <span class="check" style="color: #ef4444;">✓</span> <p>Oltre 150+ trasformazioni di successo.</p>
+                </div>
+            </div>
+            <div class="hero-visual reveal-right">
+                <div class="glass-card mockup-card">
+                    <div style="width: 100%; height: 300px; background: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80') center/cover; border-radius: 12px; margin-bottom: 1rem;"></div>
+                    <h3 style="font-size: 1.2rem;">"Non pensavo fosse possibile alla mia età."</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 0;">- Giovanni, -12kg in 3 mesi</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Benefits -->
+    <section class="steps-section" id="benefits">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Perché il mio metodo funziona</h2>
+                <p class="section-subtitle">Dimentica ore infinite sul tapis roulant e broccoli sconditi.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card reveal-up" style="--delay: 1">
+                    <div class="step-icon" style="background: #ef4444;">🏋️</div>
+                    <h3>Allenamenti Brevi</h3>
+                    <p>3 sessioni a settimana da 45 minuti. Ideale per chi ha l'agenda piena ma vuole risultati chirurgici.</p>
+                </div>
+                
+                <div class="step-card reveal-up" style="--delay: 2">
+                    <div class="step-icon" style="background: #ef4444;">🍕</div>
+                    <h3>Nutrizione Flessibile</h3>
+                    <p>Nessun cibo è vietato. Imparerai a gestire i macronutrienti per goderti le cene fuori senza sensi di colpa.</p>
+                </div>
+                
+                <div class="step-card reveal-up" style="--delay: 3">
+                    <div class="step-icon" style="background: #ef4444;">📱</div>
+                    <h3>Supporto 24/7</h3>
+                    <p>Accesso diretto al mio WhatsApp. Correzione tecnica dei video e check-in settimanali per zero stalli.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="niches-section">
+        <div class="container text-center">
+            <div class="section-header reveal">
+                <h2 class="section-title">Le Loro Trasformazioni</h2>
+                <p class="section-subtitle">Risultati reali, persone reali.</p>
+            </div>
+            <div class="social-proof-grid reveal-up">
+                <div class="glass-card review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Dopo anni di tentativi falliti, il programma di Marco mi ha finalmente dato la costanza che cercavo. Persi 8kg senza soffrire la fame."</p>
+                    <div class="review-author">
+                        <div class="author-avatar" style="background: #ef4444;">L</div>
+                        <div>
+                            <strong>Luca M.</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-secondary);">42 anni, Imprenditore</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"I workout sono sfidanti ma perfetti per i ritagli di tempo. Il check-in settimanale fa tutta la differenza per non mollare."</p>
+                    <div class="review-author">
+                        <div class="author-avatar" style="background: #ef4444;">M</div>
+                        <div>
+                            <strong>Matteo R.</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-secondary);">35 anni, Avvocato</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <div class="cta-box glass-card reveal" style="max-width: 600px; margin: 0 auto; border-color: rgba(239, 68, 68, 0.3);">
+                <div class="glow-orb cta-glow" style="background: #ef4444;"></div>
+                <h2 style="margin-bottom: 2rem;">Candidati per il Programma</h2>
+                <p>Lascia i tuoi dati per ricevere una pre-analisi gratuita del tuo stile di vita.</p>
+                
+                <form onsubmit="event.preventDefault(); alert('Questa è una demo! Il form non invia dati.');" style="margin-top: 2rem;">
+                    <div class="form-group">
+                        <label class="form-label">Nome Completo</label>
+                        <input type="text" class="form-input" required placeholder="Mario Rossi">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Numero WhatsApp</label>
+                        <input type="tel" class="form-input" required placeholder="+39 ...">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Qual è il tuo obiettivo principale?</label>
+                        <select class="form-input">
+                            <option>Perdere Peso</option>
+                            <option>Aumentare Massa</option>
+                            <option>Ricomporre la figura</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-lg" style="background: #ef4444; margin-top: 2rem;">Richiedi Contatto</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container" style="justify-content: center; text-align: center; gap: 1rem;">
+            <p>&copy; 2026 Marco Coach. Landing page powered by Landa.</p>
+            <a href="/" style="color: var(--primary-color);">Ritorna a Landa</a>
+        </div>
+    </footer>
+</body>
+</html>

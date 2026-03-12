@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landa | Landing Page Generate con IA in 48 Ore</title>
+    <meta name="description" content="Affida a Landa la creazione della tua landing page premium. Da 0 a online in sole 48 ore. Pensata per massimizzare vendite high-ticket di Coach, Agenzie e Real Estate.">
+    <meta name="keywords" content="landing page, ia, agenzia landing page, copywriting persuasivo, coach, real estate, acquisizione clienti">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://landa-landing-omega.vercel.app/">
+    <meta property="og:title" content="Landa | Landing Page Preminum in 48 Ore">
+    <meta property="og:description" content="Affida a Landa la creazione della tua landing page premium. Da 0 a online in sole 48 ore. Pensata per massimizzare vendite high-ticket.">
+    <meta property="og:image" content="https://landa-landing-omega.vercel.app/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://landa-landing-omega.vercel.app/">
+    <meta property="twitter:title" content="Landa | Landing Page Preminum in 48 Ore">
+    <meta property="twitter:description" content="Affida a Landa la creazione della tua landing page premium. Da 0 a online in sole 48 ore.">
+    <meta property="twitter:image" content="https://landa-landing-omega.vercel.app/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- SEO e Multilingua -->
+    <link rel="alternate" href="https://landa-landing-omega.vercel.app/" hreflang="it" />
+    <link rel="alternate" href="https://landa-landing-omega.vercel.app/en" hreflang="en" />
+    
+    <!-- Google Analytics (Placeholder) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script> 
+    -->
+
+    <!-- Preload risorse per performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet" />
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">Landa<span class="logo-accent">.</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#how-it-works" data-i18n="nav-how-it-works">Il Processo</a></li>
+                <li><a href="#niches" data-i18n="nav-niches">Settori</a></li>
+                <li><a href="#pricing" data-i18n="nav-pricing">Prezzi</a></li>
+                <li><a href="#faq" data-i18n="nav-faq">FAQ</a></li>
+            </ul>
+            <div class="nav-cta-group">
+                <select id="lang-switcher" class="lang-switcher" aria-label="Cambia Lingua">
+                    <option value="it" selected>IT</option>
+                    <option value="en">EN</option>
+                </select>
+                <a href="https://calendly.com/" target="_blank" class="btn btn-outline nav-cta" data-i18n="nav-cta" data-track="calendly_nav">Prenota una Chiamata</a>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge" data-i18n="hero-badge">🚀 Consegna Rapida in 48 Ore</div>
+                <h1 class="hero-title" data-i18n="hero-title">Landing page che convertono il traffico in <span class="text-gradient">chiamate e contatti</span>.</h1>
+                <p class="hero-subtitle" data-i18n="hero-subtitle">Landa progetta, scrive in ottica conversioni e pubblica landing page premium. Smetti di perdere lead e lancia la tua offerta in sole 48 ore.</p>
+                <div class="hero-buttons">
+                    <a href="https://calendly.com/" target="_blank" class="btn btn-primary btn-lg shine-effect" data-i18n="hero-btn-primary" data-track="calendly_hero">Prenota una Sessione Strategica</a>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-secondary btn-lg" data-i18n="hero-btn-secondary" data-track="whatsapp_hero">Chatta su WhatsApp</a>
+                </div>
+                <div class="hero-trust">
+                    <span class="check">✓</span> <p data-i18n="hero-trust">Inclusa 1 revisione per garantire la massima precisione.</p>
+                </div>
+            </div>
+            <div class="hero-visual reveal-right">
+                <div class="glass-card mockup-card">
+                    <div class="mockup-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-skeleton hero-banner"></div>
+                        <div class="mockup-skeleton title"></div>
+                        <div class="mockup-skeleton text"></div>
+                        <div class="mockup-skeleton btn"></div>
+                        <div class="mockup-skeleton grid">
+                            <div class="grid-item"></div>
+                            <div class="grid-item"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Process / How it works -->
+    <section class="steps-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" data-i18n="steps-title">3 Passi, 48 Ore. Zero Stress.</h2>
+                <p class="section-subtitle" data-i18n="steps-subtitle">Un processo collaudato focalizzato solo sulla velocità e sulla conversione.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card reveal-up" style="--delay: 1">
+                    <div class="step-icon">1</div>
+                    <h3 data-i18n="steps-1-title">1. Inviaci Offerta e Target</h3>
+                    <p data-i18n="steps-1-desc">Compili un breve form o facciamo una call. Ci spieghi cosa vendi e a chi ti rivolgi.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                
+                <div class="step-card reveal-up" style="--delay: 2">
+                    <div class="step-icon">2</div>
+                    <h3 data-i18n="steps-2-title">2. Landa Disegna e Scrive</h3>
+                    <p data-i18n="steps-2-desc">Sviluppiamo il layout, scriviamo il copy persuasivo e applichiamo i trigger mentali.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                
+                <div class="step-card reveal-up" style="--delay: 3">
+                    <div class="step-icon">3</div>
+                    <h3 data-i18n="steps-3-title">3. Vai Online in 48h</h3>
+                    <p data-i18n="steps-3-desc">Ti consegniamo la pagina chiavi in mano. Inclusa 1 revisione per eventuali aggiustamenti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Niches / Portfolio placeholders -->
+    <section class="niches-section" id="niches">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" data-i18n="niches-title">Scopri l'esempio per la tua industria</h2>
+                <p class="section-subtitle" data-i18n="niches-subtitle">Non credere alle parole. Guarda i sistemi esatti che costruiamo per massimizzare le conversioni nei mercati più saturi.</p>
+            </div>
+
+            <div class="niche-container reveal-up">
+                <!-- Gym / Fitness Variant -->
+                <div class="niche-row">
+                    <div class="niche-content">
+                        <div class="badge" data-i18n="niche-1-badge">Template: Fitness & Personal Trainers</div>
+                        <h3 data-i18n="niche-1-title">Riempi la tua agenda di coaching</h3>
+                        <p data-i18n="niche-1-desc">Costruiamo landing page che eliminano i perditempo. Trasformiamo i tuoi follower Instagram in iscritti attivi ai tuoi percorsi high-ticket tramite copy motivazionale ed eliminazione degli ostacoli mentali.</p>
+                        <ul class="niche-features-list">
+                            <li><span class="check">✓</span> <span data-i18n="niche-1-f1">Form intermedio per qualificare subito il lead</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-1-f2">Sezione metodologica "Come Funziona"</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-1-f3">Scarsità reale (es. Solo 5 posti disponibili al mese)</span></li>
+                        </ul>
+                        <a href="free-audit.html" class="btn btn-outline niche-cta" data-i18n="niche-1-cta" data-track="niche_gym_cta">Richiedi audit per il tuo profilo Fitness</a>
+                    </div>
+                    <div class="niche-visual">
+                        <div class="niche-mockup">
+                            <div class="niche-mockup-top">
+                                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                            </div>
+                            <div class="niche-mockup-body coach-mockup">
+                                <div class="mockup-skeleton banner fitness"></div>
+                                <div class="mockup-skeleton title"></div>
+                                <div class="mockup-skeleton text"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agency Variant -->
+                <div class="niche-row reverse">
+                    <div class="niche-content">
+                        <div class="badge" data-i18n="niche-2-badge">Template: Agenzie Marketing & B2B</div>
+                        <h3 data-i18n="niche-2-title">Il funnel per scalare la tua agenzia</h3>
+                        <p data-i18n="niche-2-desc">Un'agenzia deve comunicare estrema autorità. Costruiamo landing per acquisire nuovi merchant o per offrire ai tuoi clienti un servizio di funnel building in white-label.</p>
+                        <ul class="niche-features-list">
+                            <li><span class="check">✓</span> <span data-i18n="niche-2-f1">Integrazione Calendly per prenotazione Discovery Call</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-2-f2">Griglia di casi studio dinamici focalizzati sul ROAS</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-2-f3">Modello "Audit Gratuito" per abbattere le barriere</span></li>
+                        </ul>
+                        <a href="free-audit.html" class="btn btn-outline niche-cta" data-i18n="niche-2-cta" data-track="niche_agency_cta">Richiedi audit per la tua Agenzia</a>
+                    </div>
+                    <div class="niche-visual">
+                        <div class="niche-mockup">
+                            <div class="niche-mockup-top">
+                                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                            </div>
+                            <div class="niche-mockup-body agency-mockup">
+                                <div class="mockup-skeleton grid">
+                                    <div class="grid-item"></div><div class="grid-item"></div>
+                                    <div class="grid-item"></div><div class="grid-item"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real Estate Variant -->
+                <div class="niche-row">
+                    <div class="niche-content">
+                        <div class="badge" data-i18n="niche-3-badge">Template: Agenti Immobiliari</div>
+                        <h3 data-i18n="niche-3-title">Acquisisci mandati in esclusiva</h3>
+                        <p data-i18n="niche-3-desc">Inutile vendere te stesso. Costruiamo funnel di "Valutazione Gratuita Immobile" che catturano i contatti dei venditori prima della concorrenza locale.</p>
+                        <ul class="niche-features-list">
+                            <li><span class="check">✓</span> <span data-i18n="niche-3-f1">Form multi-step veloce per dettagli dell'immobile</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-3-f2">Mappa dell'autorità locale basata sui CAP</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="niche-3-f3">Struttura per scremare compratori non qualificati</span></li>
+                        </ul>
+                        <a href="free-audit.html" class="btn btn-outline niche-cta" data-i18n="niche-3-cta" data-track="niche_estate_cta">Richiedi audit per la tua Agenzia Immobiliare</a>
+                    </div>
+                    <div class="niche-visual">
+                        <div class="niche-mockup">
+                            <div class="niche-mockup-top">
+                                <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                            </div>
+                            <div class="niche-mockup-body estate-mockup">
+                                <div class="mockup-skeleton banner map"></div>
+                                <div class="mockup-skeleton btn block"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Who is it for -->
+    <section class="who-section" id="audience">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge" data-i18n="who-badge">Per chi è Landa</div>
+                <h2 class="section-title" data-i18n="who-title">Ottimizzato per chi vende competenze e servizi</h2>
+                <p class="section-subtitle" data-i18n="who-subtitle">Se vendi e-commerce a basso scontrino, non fa per te. Abbiamo perfezionato il framework per chi chiude vendite di alto valore.</p>
+            </div>
+
+            <div class="who-split reveal-up">
+                <div class="who-card glass-card success-card">
+                    <h3 data-i18n="who-for-title">Landa fa per te se:</h3>
+                    <ul>
+                        <li><span class="check">✓</span> <span data-i18n="who-for-1">Sei un Coach o Consulente che vende percorsi high-ticket.</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="who-for-2">Sei un'Agenzia Marketing che ha bisogno di imbuti veloci per i clienti.</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="who-for-3">Sei un Agente Immobiliare che vuole acquisire mandati.</span></li>
+                    </ul>
+                </div>
+                <div class="who-card glass-card danger-card">
+                    <h3 data-i18n="who-not-title">Landa NON fa per te se:</h3>
+                    <ul>
+                        <li><span class="cross">✕</span> <span data-i18n="who-not-1">Vendi prodotti fisici low-cost in dropshipping.</span></li>
+                        <li><span class="cross">✕</span> <span data-i18n="who-not-2">Vuoi un sito vetrina aziendale da 20 pagine.</span></li>
+                        <li><span class="cross">✕</span> <span data-i18n="who-not-3">Non sei disposto a investire nel tuo posizionamento.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" data-i18n="price-title">Semplice, Veloce, Trasparente</h2>
+                <p class="section-subtitle" data-i18n="price-subtitle">Prezzi studiati per abbattere i costi delle agenzie tradizionali e darti risultati immediati.</p>
+            </div>
+            
+            <div class="pricing-cards">
+                <!-- Starter Plan -->
+                <div class="price-card glass-card reveal-up" style="--delay: 1">
+                    <div class="plan-name" data-i18n="price-1-name">Starter</div>
+                    <div class="plan-price" data-i18n="price-1-price">€149</div>
+                    <div class="plan-desc" data-i18n="price-1-desc">Per testare velocemente una nuova offerta sul mercato.</div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> <span data-i18n="price-1-f1">Landing Page Singola Strutturata</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-1-f2">Design Template Premium</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-1-f3">Ottimizzazione Mobile-First</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-1-f4">Consegna Standard</span></li>
+                    </ul>
+                    <a href="https://calendly.com/" target="_blank" class="btn btn-outline btn-block" data-i18n="price-btn-outline" data-track="calendly_pricing_starter">Inizia Ora</a>
+                </div>
+                
+                <!-- Growth Plan -->
+                <div class="price-card glass-card popular reveal-up" style="--delay: 2">
+                    <div class="popular-badge" data-i18n="price-2-badge">Consigliato</div>
+                    <div class="plan-name" data-i18n="price-2-name">Growth</div>
+                    <div class="plan-price" data-i18n="price-2-price">€249</div>
+                    <div class="plan-desc" data-i18n="price-2-desc">Configurazione completa con copywriting persuasivo IA.</div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> <span data-i18n="price-2-f1">Design Premium Ad Alta Conversione</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-2-f2">Copywriting IA Focalizzato sulle Vendite</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-2-f3">Setup Form Acquisizione Contatti</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-2-f4">1 Revisione Inclusa</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-2-f5">Consegna Rapida 48h</span></li>
+                    </ul>
+                    <a href="https://calendly.com/" target="_blank" class="btn btn-primary btn-block shine-effect" data-i18n="price-btn-primary" data-track="calendly_pricing_growth">Scegli Growth</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="price-card glass-card reveal-up" style="--delay: 3">
+                    <div class="plan-name" data-i18n="price-3-name">Premium</div>
+                    <div class="plan-price" data-i18n="price-3-price">€349</div>
+                    <div class="plan-desc" data-i18n="price-3-desc">Il pacchetto senza compromessi per chi scala.</div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> <span data-i18n="price-3-f1">Integrazioni Avanzate (Calendly/CRM)</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-3-f2">Configurazione Tracking Eventi</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-3-f3">Scelta Multipla Varianti Grafiche</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-3-f4">2 Revisioni Incluse</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price-3-f5">Consegna Prioritaria Assoluta</span></li>
+                    </ul>
+                    <a href="https://calendly.com/" target="_blank" class="btn btn-outline btn-block" data-i18n="price-btn-outline" data-track="calendly_pricing_premium">Inizia Ora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container faq-container reveal">
+            <h2 class="section-title text-center" data-i18n="faq-title">Domande Frequenti</h2>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="faq-1-q">Garanzia di 48 ore: è reale?</span>
+                        <span class="cross">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-1-a">Assolutamente sì. Dal momento in cui riceviamo tutte le informazioni sulla tua offerta, il team Landa si impegna a consegnarti la prima versione online entro 48 ore esatte.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="faq-2-q">Posso modificare la pagina dopo la consegna?</span>
+                        <span class="cross">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-2-a">Sì, tutti i piani includono almeno 1 ciclo di revisione gratuito. Successivamente, la pagina è tua al 100% e potrai aggiornarla facilmente.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="faq-3-q">Quali piattaforme usate?</span>
+                        <span class="cross">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-3-a">Creiamo le landing su HTML/CSS statico per velocità estrema, o se preferisci le implementiamo sul tuo builder esistente (es. WordPress, ClickFunnels, Leadpages) previo accordo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-i18n="faq-4-q">E se non ho immagini da fornirvi?</span>
+                        <span class="cross">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-4-a">Nessun problema. Utilizziamo asset visivi e icone royalty-free di altissima fascia che si abbinano all'estetica premium del tuo brand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Lead Capture (Calendly Focus) -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <div class="cta-box glass-card reveal">
+                <div class="glow-orb cta-glow"></div>
+                <h2 data-i18n="cta-title">Il momento di scalare è ora.</h2>
+                <p data-i18n="cta-desc">Non lasciare al caso le tue conversioni. Prenota una chiacchierata informale con noi: analizzeremo il tuo processo attuale senza alcun impegno.</p>
+                <div class="contact-buttons-wrapper">
+                    <a href="https://calendly.com/" target="_blank" class="btn btn-primary btn-lg shine-effect" data-i18n="cta-btn-main" data-track="calendly_footer">Prenota tramite Calendly</a>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-outline btn-lg" data-i18n="cta-btn-wa" data-track="whatsapp_footer">o scrivici su WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <span class="logo-text">Landa<span class="logo-accent">.</span></span>
+                <p data-i18n="footer-desc">Landing page premium, consegnate in 48h.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4 data-i18n="footer-nav">Navigazione</h4>
+                    <ul>
+                        <li><a href="#niches" data-i18n="nav-niches">Settori</a></li>
+                        <li><a href="#how-it-works" data-i18n="nav-how-it-works">Il Processo</a></li>
+                        <li><a href="#pricing" data-i18n="nav-pricing">Prezzi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer-legal">Legal</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer-privacy">Privacy Policy</a></li>
+                        <li><a href="#" data-i18n="footer-terms">Termini di Servizio</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-rights">&copy; 2026 Landa. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="https://calendly.com/" target="_blank" class="btn btn-primary btn-block shine-effect" data-i18n="sticky-cta" data-track="calendly_sticky">Prenota Strategy Call Gratuita</a>
+    </div>
+
+    <!-- Script -->
+    <script src="translations.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="tracking.js" defer></script>
+</body>
+</html>

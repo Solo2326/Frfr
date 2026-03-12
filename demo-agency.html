@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo | Agenzia Marketing B2B</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet" />
+    
+    <!-- CSS (reusing main styles) -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Specific minor overrides for demo -->
+    <style>
+        .demo-badge-banner {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            text-align: center;
+            padding: 10px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            border-bottom: 1px solid rgba(59, 130, 246, 0.3);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .navbar {
+            top: 40px; /* offset for banner */
+        }
+        .hero {
+            padding-top: calc(var(--nav-height) + 8rem);
+        }
+        .agency-primary {
+            background: #10b981 !important;
+            color: white !important;
+        }
+        .agency-gradient {
+            background: linear-gradient(135deg, #10b981, #059669) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+        }
+        .roas-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .roas-stat {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            padding: 1rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .roas-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #10b981;
+            font-family: var(--font-heading);
+        }
+        .roas-label {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        
+        .social-proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .review-card {
+            padding: 2rem;
+            text-align: left;
+        }
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px; /* square for B2B */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            background: #10b981;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-badge-banner">Landa Demo ✨ | Questo è un esempio mock-up per Agenzie Marketing</div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text" style="font-size: 1.2rem;">GrowthAgency<span class="logo-accent" style="color: #10b981;">_</span></span>
+            </div>
+            <div class="nav-cta-group">
+                <a href="#contact" class="btn btn-outline nav-cta">Richiedi Audit</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-glow" style="background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, transparent 60%);"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">📈 Performance Marketing Partner</div>
+                <h1 class="hero-title">Scaliamo il tuo E-commerce con un ritorno sull'investimento <span class="text-gradient agency-gradient">Tracciato</span>.</h1>
+                <p class="hero-subtitle">Non vendiamo "visibilità". Costruiamo infrastrutture di acquisizione clienti basate su Meta Ads, Google Ads e TikTok, gestendo capitali con precisione scientifica.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg shine-effect agency-primary">Prenota la tua Discovery Call</a>
+                </div>
+                <div class="hero-trust">
+                    <span class="check" style="color: #10b981;">✓</span> <p>Gestiti oltre 5M€ in ad-spend nel solo 2025.</p>
+                </div>
+            </div>
+            <div class="hero-visual reveal-right">
+                <div class="glass-card mockup-card">
+                    <h3 style="font-size: 1.2rem; text-align: center;">Risultati Medi Clienti Q1</h3>
+                    <div class="roas-grid">
+                        <div class="roas-stat">
+                            <div class="roas-value">+140%</div>
+                            <div class="roas-label">Volume di Vendita</div>
+                        </div>
+                        <div class="roas-stat">
+                            <div class="roas-value">4.2x</div>
+                            <div class="roas-label">ROAS Medio Totale</div>
+                        </div>
+                        <div class="roas-stat" style="grid-column: span 2;">
+                            <div class="roas-value">-35%</div>
+                            <div class="roas-label">Cost per Acquisition (CPA)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Benefits -->
+    <section class="steps-section" id="benefits">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">L'Ecosistema in Tre Fasi</h2>
+                <p class="section-subtitle">Il nostro processo d'onboarding e scalata per portare il tuo brand al next-level.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card reveal-up" style="--delay: 1">
+                    <div class="step-icon agency-primary">🛠️</div>
+                    <h3>Setup Innovativo</h3>
+                    <p>Revisione totale del tracciamento Server-Side e analisi storico account per identificare leakage sui margini.</p>
+                </div>
+                
+                <div class="step-card reveal-up" style="--delay: 2">
+                    <div class="step-icon agency-primary">🧪</div>
+                    <h3>Testing Creativo</h3>
+                    <p>Produzione in-house di creatività e User Generated Content. Testiamo decine di angoli a budget ridotto.</p>
+                </div>
+                
+                <div class="step-card reveal-up" style="--delay: 3">
+                    <div class="step-icon agency-primary">🚀</div>
+                    <h3>Scale-out Orizzontale</h3>
+                    <p>Individuati i winner "evergreen", iniziamo la scalata su nuove piattaforme, garantendo profittabilità stabile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="niches-section">
+        <div class="container text-center">
+            <div class="section-header reveal">
+                <h2 class="section-title">Casi Studio e Partner</h2>
+                <p class="section-subtitle">Aziende che si affidano alle nostre strategie di Media Buying.</p>
+            </div>
+            <div class="social-proof-grid reveal-up">
+                <div class="glass-card review-card">
+                    <div style="color: #10b981; font-weight: bold; margin-bottom: 0.5rem; font-size: 1.2rem;">Shop Beauty Milano</div>
+                    <p class="review-text">"Prima di loro bloccavamo il budget perché il ROAS calava in fase di scaling. In 6 mesi hanno stabilizzato il nostro costo d'acquisto raddoppiando i volumi su Meta."</p>
+                    <div class="review-author">
+                        <div class="author-avatar agency-primary">C</div>
+                        <div>
+                            <strong>Cristina M.</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-secondary);">CMO e Co-Founder</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card review-card">
+                    <div style="color: #10b981; font-weight: bold; margin-bottom: 0.5rem; font-size: 1.2rem;">TechGear Store</div>
+                    <p class="review-text">"Un approccio totalmente data-driven. Hanno implementato il server-side tracking salvando letteralmente le nostre campagne PMax di Google."</p>
+                    <div class="review-author">
+                        <div class="author-avatar agency-primary">E</div>
+                        <div>
+                            <strong>Edoardo V.</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-secondary);">Proprietario & CEO</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <div class="cta-box glass-card reveal" style="max-width: 600px; margin: 0 auto; border-color: rgba(16, 185, 129, 0.3);">
+                <div class="glow-orb cta-glow agency-primary"></div>
+                <h2 style="margin-bottom: 2rem;">Fissa la tua Discovery Call</h2>
+                <p>30 minuti. Nessuna vendita invadente. Ti mostreremo, conti alla mano, dove il tuo funnel sta perdendo soldi.</p>
+                
+                <div style="background: rgba(255,255,255,0.05); padding: 2rem; border-radius: 12px; margin-top: 2rem;">
+                    <h3 style="font-size: 1.1rem; margin-bottom: 1rem;">Sei Qualificato per lavorare con noi se:</h3>
+                    <ul style="text-align: left; list-style: none; padding: 0; margin-bottom: 2rem;">
+                        <li style="margin-bottom: 0.5rem;"><span style="color: #10b981;">✓</span> Investi minimo 3k€/mese in ads</li>
+                        <li style="margin-bottom: 0.5rem;"><span style="color: #10b981;">✓</span> Hai un prodotto validato dal mercato</li>
+                        <li><span style="color: #10b981;">✓</span> Sei disposto a scalare l'inventario</li>
+                    </ul>
+                    <!-- Calendly Mockup Button -->
+                    <a href="#mockup-calendly" class="btn btn-primary btn-block btn-lg agency-primary" onclick="alert('Demo: Redirect al Calendly dell\'Agenzia');">Scegli Data e Ora (Calendly)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container" style="justify-content: center; text-align: center; gap: 1rem;">
+            <p>&copy; 2026 GrowthAgency. Landing page powered by Landa.</p>
+            <a href="/" style="color: var(--primary-color);">Ritorna a Landa</a>
+        </div>
+    </footer>
+</body>
+</html>
